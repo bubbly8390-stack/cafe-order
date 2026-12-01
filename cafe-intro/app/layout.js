@@ -1,7 +1,7 @@
 import "./globals.css";
 
 // 모든 페이지에 들어가는 metadata — title.template은 페이지 제목 뒤에 가게 이름을 붙입니다
-export const metadate = {
+export const metadata = {
   title: {
     default: "오즈 카페",
     template: "%s | 오즈 카페",
