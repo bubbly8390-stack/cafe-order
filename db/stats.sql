@@ -11,7 +11,7 @@ SELECT m.name, COUNT(*) AS sold
 FROM order_items oi
 JOIN menus m ON oi.menu_id = m.id
 GROUP BY m.id, m.name
-ORDER BY sold GROUP BY, m.id;
+ORDER BY sold DESC, m.id;
 
 -- ③ 두 번 이상 담긴 메뉴만
 SELECT m.name, COUNT(*) AS sold
